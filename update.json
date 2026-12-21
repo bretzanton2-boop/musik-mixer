@@ -1,8 +1,9 @@
 {
- "v": "4.2",
+ "v": "4.3",
  "basis": 1,
  "t": "2026-12-21",
  "neu": [
+  "Die App heißt jetzt Musik Mixer",
   "Die Leiste unten ist schmaler und wird weich breiter, wenn die Namen erscheinen",
   "Ordner sehen jetzt aus wie Ordner, ein neues Projekt startest du über das Plus",
   "Den Zeiger auf der Zeitachse kannst du oben anfassen und verschieben",
@@ -10,6 +11,6 @@
   "Ein Klick auf einen Namen markiert ihn ganz",
   "In Stimmen aufteilen läuft im Hintergrund weiter, der Kreis neben der Wolke zeigt, wie weit es ist"
  ],
- "paket": "pakete/4.2.json.gz",
- "sha256": "3ff767be8d07b266e0f18962137e61f1651f3b91e7f0e83d64b1cf3ac5f77d6c"
+ "paket": "pakete/4.3.json.gz",
+ "sha256": "535ae70d91d6a7fc338bcbc60b0c9acb7e0d028a51cdcf4322a633d665162263"
 }
