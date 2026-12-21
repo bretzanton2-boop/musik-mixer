@@ -1,16 +1,14 @@
 {
- "v": "4.3",
+ "v": "4.4",
  "basis": 1,
  "t": "2026-12-21",
  "neu": [
-  "Die App heißt jetzt Musik Mixer",
-  "Die Leiste unten ist schmaler und wird weich breiter, wenn die Namen erscheinen",
-  "Ordner sehen jetzt aus wie Ordner, ein neues Projekt startest du über das Plus",
-  "Den Zeiger auf der Zeitachse kannst du oben anfassen und verschieben",
-  "Beim Vorspulen im Video siehst du sofort das passende Bild, und das kleine Video lässt sich verschieben",
-  "Ein Klick auf einen Namen markiert ihn ganz",
-  "In Stimmen aufteilen läuft im Hintergrund weiter, der Kreis neben der Wolke zeigt, wie weit es ist"
+  "Alle Symbole sind runder und kräftiger",
+  "Die rote Linie auf der Zeitachse folgt der Maus jetzt ganz genau",
+  "Schneidest du oben auf der Zeitleiste oder mit gedrückter Umschalttaste, werden alle Spuren geschnitten",
+  "„Allein hören“ schaltet eine stumme Spur gleich wieder ein",
+  "Lesezeichen zeigen beim Anklicken ihren ganzen Text"
  ],
- "paket": "pakete/4.3.json.gz",
- "sha256": "535ae70d91d6a7fc338bcbc60b0c9acb7e0d028a51cdcf4322a633d665162263"
+ "paket": "pakete/4.4.json.gz",
+ "sha256": "1ba13e6e30ddb686caaa091c6fb9949b277f160fc6c472c9ced7c5e6703982b3"
 }
