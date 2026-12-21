@@ -1,14 +1,16 @@
 {
- "v": "4.4",
+ "v": "4.5",
  "basis": 1,
  "t": "2026-12-21",
  "neu": [
+  "Die rote Linie bleibt beim Ziehen kurz an Schnitten und Enden hängen, wenn der Magnet an ist",
+  "Beim Schneiden siehst du genau, welche Spur du triffst",
   "Alle Symbole sind runder und kräftiger",
   "Die rote Linie auf der Zeitachse folgt der Maus jetzt ganz genau",
   "Schneidest du oben auf der Zeitleiste oder mit gedrückter Umschalttaste, werden alle Spuren geschnitten",
   "„Allein hören“ schaltet eine stumme Spur gleich wieder ein",
   "Lesezeichen zeigen beim Anklicken ihren ganzen Text"
  ],
- "paket": "pakete/4.4.json.gz",
- "sha256": "1ba13e6e30ddb686caaa091c6fb9949b277f160fc6c472c9ced7c5e6703982b3"
+ "paket": "pakete/4.5.json.gz",
+ "sha256": "bbfc6b819666d8a08ff717aed44046427113fe18fd35910037c3521936286322"
 }
