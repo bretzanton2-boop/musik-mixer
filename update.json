@@ -1,8 +1,12 @@
 {
- "v": "4.5",
+ "v": "4.6",
  "basis": 1,
- "t": "2026-12-21",
+ "t": "2026-12-22",
  "neu": [
+  "Eine neue Startseite: Oben fängst du etwas Neues an oder machst beim letzten Projekt weiter, darunter liegen deine Projekte",
+  "Ordner sind jetzt aufgeklappte Mappen, du siehst gleich, was darin liegt",
+  "Je länger du mit der App arbeitest, desto später und knapper erscheinen die Erklärungen",
+  "Wenn du möchtest, zählt die App mit, was du benutzt, damit sie besser wird. Sie fragt dich vorher",
   "Die rote Linie bleibt beim Ziehen kurz an Schnitten und Enden hängen, wenn der Magnet an ist",
   "Beim Schneiden siehst du genau, welche Spur du triffst",
   "Alle Symbole sind runder und kräftiger",
@@ -11,6 +15,6 @@
   "„Allein hören“ schaltet eine stumme Spur gleich wieder ein",
   "Lesezeichen zeigen beim Anklicken ihren ganzen Text"
  ],
- "paket": "pakete/4.5.json.gz",
- "sha256": "bbfc6b819666d8a08ff717aed44046427113fe18fd35910037c3521936286322"
+ "paket": "pakete/4.6.json.gz",
+ "sha256": "8ea636eaa760c4ff18138a87cafa387f71437204b2d0cad212ea7c879c6e0cef"
 }
