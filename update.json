@@ -1,8 +1,11 @@
 {
- "v": "5.0",
+ "v": "5.1",
  "basis": 1,
  "t": "2026-12-23",
  "neu": [
+  "Plié dreht sich jetzt räumlich und schaut dich auch mal an",
+  "Neu: Zuckerstange, Wärmflasche und kräftiges Schütteln nach dem Regen",
+  "Der Weihnachtsschmuck verschwindet nach den Feiertagen von selbst",
   "Plié ist da: ein kleiner Flamingo lebt jetzt auf der Startseite",
   "Plié reagiert auf Wetter, Uhrzeit, Jahreszeit und Feiertage",
   "Komm mit dem Mauszeiger näher oder klicke Plié an",
@@ -11,11 +14,8 @@
   "Über das neue Plus oben fügst du Musik hinzu, ohne sie in die Spur zu ziehen",
   "Ordner sehen jetzt aus wie Ordner, ihr Inhalt liegt in einem eigenen Fach",
   "Kräftigere Farben auf der Startseite",
-  "Die Startseite ist ruhiger und aufgeräumt: Neues Projekt und Weitermachen, darunter zuletzt Benutztes und deine Ordner",
-  "Ordner klappen direkt in ihrer Kachel auf und zu",
-  "Die Texte in der ganzen App sind kürzer",
-  "Das Beispiel bleibt liegen, bis du es entfernst"
+  "Die Startseite ist ruhiger und aufgeräumt: Neues Projekt und Weitermachen, darunter zuletzt Benutztes und deine Ordner"
  ],
- "paket": "pakete/5.0.json.gz",
- "sha256": "d8189aea8949f7afdbc8cfbaaa24cf9d1fdfd87f242e55d9d580bf871aa6f448"
+ "paket": "pakete/5.1.json.gz",
+ "sha256": "e043443869ea74c100a97b4e8beae62af2f68426c3fdc0a819bed8bb2e26801a"
 }
