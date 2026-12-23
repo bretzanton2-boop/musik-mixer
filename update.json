@@ -1,21 +1,12 @@
 {
- "v": "5.3",
+ "v": "5.4",
  "basis": 1,
  "t": "2026-12-23",
  "neu": [
-  "Dein Feedback aus den Einstellungen wird jetzt im Hintergrund übertragen",
-  "Schnee und Baum bleiben an ihrem Platz, wenn du das Fenster größer oder kleiner ziehst",
-  "Plié dreht sich jetzt räumlich und schaut dich auch mal an",
-  "Neu: Zuckerstange, Wärmflasche und kräftiges Schütteln nach dem Regen",
-  "Der Weihnachtsschmuck verschwindet nach den Feiertagen von selbst",
-  "Plié ist da: ein kleiner Flamingo lebt jetzt auf der Startseite",
-  "Plié reagiert auf Wetter, Uhrzeit, Jahreszeit und Feiertage",
-  "Komm mit dem Mauszeiger näher oder klicke Plié an",
-  "Weihnachtsschmuck auf der Startseite",
-  "In den Einstellungen lässt sich Plié ausschalten",
-  "Über das neue Plus oben fügst du Musik hinzu, ohne sie in die Spur zu ziehen",
-  "Ordner sehen jetzt aus wie Ordner, ihr Inhalt liegt in einem eigenen Fach"
+  "Ist ein Element gewählt, spielt „Wiederholen“ nur dieses in Schleife",
+  "Das Fenster rechts passt jetzt ganz auf den Bildschirm, auch wenn „Klang“ offen ist",
+  "Feedback schickst du jetzt mit Enter ab, mit Umschalt und Enter kommt ein neuer Stichpunkt"
  ],
- "paket": "pakete/5.3.json.gz",
- "sha256": "5c7672674c076c292c4e70a920383440cd4f9c3a29dbd086c486aca274ef761e"
+ "paket": "pakete/5.4.json.gz",
+ "sha256": "a7f64383cad38594bdfd584f76dbecd7f2b40af12f8dd9b773ee0df33e958fa1"
 }
