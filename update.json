@@ -1,8 +1,9 @@
 {
- "v": "5.1",
+ "v": "5.2",
  "basis": 1,
  "t": "2026-12-23",
  "neu": [
+  "Schnee und Baum bleiben an ihrem Platz, wenn du das Fenster größer oder kleiner ziehst",
   "Plié dreht sich jetzt räumlich und schaut dich auch mal an",
   "Neu: Zuckerstange, Wärmflasche und kräftiges Schütteln nach dem Regen",
   "Der Weihnachtsschmuck verschwindet nach den Feiertagen von selbst",
@@ -13,9 +14,8 @@
   "In den Einstellungen lässt sich Plié ausschalten",
   "Über das neue Plus oben fügst du Musik hinzu, ohne sie in die Spur zu ziehen",
   "Ordner sehen jetzt aus wie Ordner, ihr Inhalt liegt in einem eigenen Fach",
-  "Kräftigere Farben auf der Startseite",
-  "Die Startseite ist ruhiger und aufgeräumt: Neues Projekt und Weitermachen, darunter zuletzt Benutztes und deine Ordner"
+  "Kräftigere Farben auf der Startseite"
  ],
- "paket": "pakete/5.1.json.gz",
- "sha256": "e043443869ea74c100a97b4e8beae62af2f68426c3fdc0a819bed8bb2e26801a"
+ "paket": "pakete/5.2.json.gz",
+ "sha256": "f5ed23506a424fe3da3bdf8f29e88cda3bf205a233dcfeb4b905fd8de4371481"
 }
